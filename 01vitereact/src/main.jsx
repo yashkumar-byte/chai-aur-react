@@ -1,7 +1,6 @@
 import { StrictMode } from 'react'
 import React from 'react'
 import { createRoot } from 'react-dom/client'
-
 import App from './App.jsx'
 
 function MyApp(){
@@ -34,7 +33,7 @@ const reactElement = React.createElement(
     href: 'https://google.com',target: '_blank'
   },
   'click me to visit google',
-  anotherUser
+  anotherElement
 )
 
 
